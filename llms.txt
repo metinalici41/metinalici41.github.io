@@ -33,7 +33,7 @@
 - [Komisyonsuz Restoran Rezervasyon Otomasyonu](https://metinruzgar.com/restoran-rezervasyon-otomasyonu)
 - [Restoran No-Show Önleme Rehberi](https://metinruzgar.com/rehber/restoran-no-show-gelmeyen-masa-nasil-onlenir)
 - [Kuaför Randevu Sistemi ve Zarif Kuaför Vaka Analizi](https://metinruzgar.com/kuafor-randevu-sistemi#hizli-onizleme)
-- [Güzellik Merkezi Seans ve Cihaz Randevu Sistemi](https://metinruzgar.com/guzellik-merkezi-randevu-sistemi#canli-onizleme)
+- [Güzellik Merkezi Seans ve Cihaz Randevu Sistemi](https://metinruzgar.com/guzellik-merkezi-randevu-sistemi#hizli-onizleme)
 - [Komisyonsuz Kuaför Randevu Rehberi](https://metinruzgar.com/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi)
 - [Merkezi ERP Panel Yönetimi Canlı Simülatörü](https://metinruzgar.com/erp-panel-yonetimi#canli-onizleme)
 - [Excel'den Web Tabanlı ERP Sistemine Geçiş Rehberi](https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi)

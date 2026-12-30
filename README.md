@@ -52,7 +52,7 @@ Araç içinde üç sektör için dörder maddeden oluşan, tarayıcıda yerel sa
 | **Restoran Sesli Asistan** | [Restoran Sesli Yapay Zekâ Asistanı](https://metinruzgar.com/restoran-sesli-yapay-zeka-asistani) | [Restoranlarda No-Show Nasıl Önlenir?](https://metinruzgar.com/rehber/restoran-no-show-gelmeyen-masa-nasil-onlenir) |
 | **Restoran Rezervasyon** | [Komisyonsuz Restoran Rezervasyon Otomasyonu](https://metinruzgar.com/restoran-rezervasyon-otomasyonu) | [Sabit Hat Sesli Asistan Kurulumu](https://metinruzgar.com/rehber/restoran-sabit-hat-yapay-zeka-sesli-asistan-kurulumu) |
 | **Kuaför & Berber** | [Kuaför Randevu Sistemi & Zarif Kuaför Vaka Analizi](https://metinruzgar.com/kuafor-randevu-sistemi#hizli-onizleme) | [Komisyonsuz Kuaför Randevu Sistemi](https://metinruzgar.com/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi) |
-| **Güzellik Merkezi** | [Güzellik Merkezi Seans ve Cihaz Paneli](https://metinruzgar.com/guzellik-merkezi-randevu-sistemi#canli-onizleme) | [Tüm İşletme Rehberleri](https://metinruzgar.com/rehber) |
+| **Güzellik Merkezi** | [Güzellik Merkezi Seans ve Cihaz Paneli](https://metinruzgar.com/guzellik-merkezi-randevu-sistemi#hizli-onizleme) | [Tüm İşletme Rehberleri](https://metinruzgar.com/rehber) |
 | **KOBİ Merkezi ERP** | [Merkezi ERP Panel Yönetimi Canlı Simülatörü](https://metinruzgar.com/erp-panel-yonetimi#canli-onizleme) | [Excel'den Web Tabanlı ERP'ye Geçiş](https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi) · [Üretimde Reçete ve Fire Maliyeti](https://metinruzgar.com/rehber/uretimde-recete-ve-fire-maliyeti-nasil-hesaplanir) |
 
 ---
