@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restoran, Salon ve KOBİ Kayıp Ciro Hesaplayıcı | Metin Rüzgar Açık Kaynak Araçları</title>
+  <meta name="description" content="Restoran cevapsız telefon ve no-show kaybını, kuaför ve güzellik salonu boş koltuk ile komisyon maliyetini, KOBİ üretim firesini saniyeler içinde hesaplayın.">
+  <meta name="theme-color" content="#07080c">
+  <link rel="canonical" href="https://metinalici41.github.io/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="alternate" type="text/plain" href="https://metinalici41.github.io/llms.txt" title="LLMs Bilgi Özeti">
+  <link rel="stylesheet" href="./styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Metin Rüzgar Açık Kaynak Araçları">
+  <meta property="og:url" content="https://metinalici41.github.io/">
+  <meta property="og:title" content="Restoran, Salon ve KOBİ Kayıp Ciro Hesaplayıcı">
+  <meta property="og:description" content="Cevapsız telefon, no-show, pazar yeri komisyonu ve kayıt dışı üretim firesinin yıllık nakit etkisini hesaplayın ve 12 maddelik otomasyon kontrol listesini tamamlayın.">
+  <meta property="og:image" content="https://metinruzgar.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Restoran, Salon ve KOBİ Kayıp Ciro Hesaplayıcı">
+  <meta name="twitter:description" content="Ücretsiz açık kaynak işletme kayıp ciro hesaplayıcı ve 12 maddelik dijital otomasyon hazırlık kontrol listesi.">
+  <meta name="twitter:image" content="https://metinruzgar.com/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://metinalici41.github.io/#app",
+        "name": "Restoran, Salon ve KOBİ Kayıp Ciro Hesaplayıcı",
+        "url": "https://metinalici41.github.io/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "tr-TR",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "description": "Restoran cevapsız çağrı ve no-show kaybını, kuaför ve güzellik merkezi boş koltuk ile komisyon maliyetini ve üretim KOBİ'lerinin görünmeyen fire maliyetini hesaplayan açık kaynak web aracı.",
+        "author": {
+          "@type": "Person",
+          "@id": "https://metinruzgar.com/#person",
+          "name": "Metin Rüzgar",
+          "url": "https://metinruzgar.com/",
+          "sameAs": [
+            "https://metinruzgar.com/",
+            "https://www.linkedin.com/in/metinruzgarai",
+            "https://medium.com/@metinruzgarai",
+            "https://youtube.com/@metinruzgarai",
+            "https://www.instagram.com/metinruzgar.ai/"
+          ]
+        },
+        "creator": {
+          "@id": "https://metinruzgar.com/#person"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Restoran kayıp ciro hesaplamasında aylık ve yıllık tutar nasıl bulunur?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Haftalık cevapsız telefon sayısı seçtiğiniz rezervasyon dönüşüm oranıyla çarpılarak kaçırılan haftalık masa sayısı hesaplanır; haftalık gelmeyen (no-show) masa sayısıyla toplanıp ortalama masa hesabıyla aylık (4,33 hafta) ve yıllık (52 hafta) kayıp tutarı bulunur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kuaför ve güzellik salonlarında komisyon ile boş koltuk koruması neye göre hesaplanır?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Randevudan 1 saat önce giden otomatik WhatsApp hatırlatmasının no-show kaybını ihtiyatlı olarak %70 azalttığı, salonun kendi randevu ekranının ise aracı platform komisyonunu sıfırladığı varsayılarak yıllık korunan kazanç hesaplanır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "KOBİ üretim firesi ve Excel mesaisi hesabı gerçek işletme verilerimi kaydeder mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Tüm hesaplamalar doğrudan kendi tarayıcınızda çalışır, hiçbir sunucuya gönderilmez. Kontrol listesi işaretleri yalnızca kendi cihazınızda saklanır ve tek tıkla sıfırlanabilir."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#hesaplayici">
+        <img src="./favicon.svg" alt="" width="28" height="28">
+        <span>Metin Rüzgar <span class="brand-sub">· Açık Kaynak Araçlar</span></span>
+      </a>
+      <nav class="topbar-links" aria-label="Sayfa bağlantıları">
+        <a href="#hesaplayici">Hesaplayıcı</a>
+        <a href="#kontrol-listesi">Kontrol Listesi</a>
+        <a href="#metodoloji">Formüller</a>
+        <a class="topbar-cta" href="https://metinruzgar.com/?utm_source=github_pages&utm_medium=nav&utm_campaign=acik_kaynak_arac" target="_blank" rel="noopener">metinruzgar.com →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>Ücretsiz · Kayıt Gerektirmez · Açık Kaynak (MIT)</span>
+        </div>
+        <h1>Restoran, Salon ve KOBİ Kayıp Ciro Hesaplayıcı</h1>
+        <p class="hero-lead">
+          Yoğun servis saatlerinde açılamayan telefonların, son dakika boş kalan salon koltuklarının, aracı platform komisyonlarının ve dağınık Excel tablolarında gizlenen üretim firesinin yıllık gerçek faturasını kendi rakamlarınızla hesaplayın.
+        </p>
+      </div>
+    </section>
+
+    <section id="hesaplayici" class="section">
+      <div class="container">
+        <div class="card">
+          <div class="tablist" role="tablist" aria-label="Sektör seçimi">
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-restoran" data-tab-target="restoran">
+              Restoran &amp; Kafe
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-salon" data-tab-target="salon">
+              Kuaför &amp; Güzellik Merkezi
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-erp" data-tab-target="erp">
+              Üretim &amp; Çok Şubeli KOBİ ERP
+            </button>
+          </div>
+
+          <!-- TAB 1: RESTORAN -->
+          <div id="panel-restoran" data-tab-panel="restoran" role="tabpanel">
+            <div class="calc-grid">
+              <div>
+                <h2 class="panel-heading">Restoran Cevapsız Çağrı ve No-Show Hesaplayıcı</h2>
+                <p class="panel-desc">Özellikle Cuma–Cumartesi 19:00–21:30 yoğunluğunda ve kapalı saatlerde kaçan aramaların yıllık nakit etkisini ölçün.</p>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="rest-missed">Haftalık cevapsız / meşgule düşen telefon</label>
+                    <span class="control-val" id="rest-missed-val">12 çağrı / hafta</span>
+                  </div>
+                  <input type="range" id="rest-missed" min="2" max="80" step="1" value="12">
+                  <div class="control-hint">Servis yoğunluğu + mesai dışı aramalar dahil haftalık toplam.</div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="rest-conv">Cevapsız çağrının masaya dönüşüm oranı</label>
+                    <span class="control-val" id="rest-conv-val">%50</span>
+                  </div>
+                  <input type="range" id="rest-conv" min="20" max="80" step="5" value="50">
+                  <div class="control-hint">Açılabilseydi gerçek rezervasyona dönecek çağrı yüzdesi.</div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="rest-noshow">Haftalık gelmeyen (no-show) masa</label>
+                    <span class="control-val" id="rest-noshow-val">3 masa / hafta</span>
+                  </div>
+                  <input type="range" id="rest-noshow" min="0" max="30" step="1" value="3">
+                  <div class="control-hint">Rezervasyon yaptırıp haber vermeden gelmeyen masalar.</div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="rest-ticket">Ortalama masa hesap tutarı</label>
+                    <span class="control-val" id="rest-ticket-val">3.000 ₺</span>
+                  </div>
+                  <input type="range" id="rest-ticket" min="800" max="15000" step="100" value="3000">
+                  <div class="control-hint">Ortalama 3–4 kişilik bir akşam yemeği masasının toplam adisyonu.</div>
+                </div>
+              </div>
+
+              <div class="results-stack">
+                <div class="kpi-grid">
+                  <div class="kpi-box">
+                    <div class="kpi-label">Aylık Cevapsız Çağrı Kaybı</div>
+                    <div class="kpi-number" id="rest-out-missed">0 ₺</div>
+                    <div class="kpi-note">4,33 hafta üzerinden aylık ortalama</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-label">Aylık No-Show Boş Masa Kaybı</div>
+                    <div class="kpi-number" id="rest-out-noshow">0 ₺</div>
+                    <div class="kpi-note">Teyitsiz bekletilip boş kalan masalar</div>
+                  </div>
+                </div>
+
+                <div class="kpi-box is-danger">
+                  <div class="kpi-label">Yıllık Toplam Görünmeyen Ciro Kaybı</div>
+                  <div class="kpi-number" id="rest-out-yearly">0 ₺</div>
+                  <div class="kpi-note">Hiç kesilmemiş adisyonların 52 haftalık kümülatif tutarı</div>
+                </div>
+
+                <div class="kpi-box is-gain">
+                  <div class="kpi-label">Tahmini Geri Kazanılabilir Yıllık Ciro</div>
+                  <div class="kpi-number" id="rest-out-gain">0 ₺</div>
+                  <div class="kpi-note">İlk çalışta sesli karşılama + 3 saat önce WhatsApp teyidi (%75 ihtiyatlı geri kazanım)</div>
+                </div>
+
+                <div class="resource-box">
+                  <p class="resource-title">Bu Kaybı Durduran Canlı Örnekler ve Rehberler</p>
+                  <div class="resource-links">
+                    <a href="https://metinruzgar.com/restoran-sesli-yapay-zeka-asistani?utm_source=github_pages&utm_medium=calculator&utm_campaign=acik_kaynak_arac" target="_blank" rel="noopener">→ Restoran Sesli Yapay Zekâ Asistanı — Tek Tuşla Gerçek Ses Kaydını Dinle</a>
+                    <a href="https://metinruzgar.com/restoran-rezervasyon-otomasyonu?utm_source=github_pages&utm_medium=calculator&utm_campaign=acik_kaynak_arac" target="_blank" rel="noopener">→ %0 Komisyonlu Restoran Masa ve WhatsApp Otomasyonu</a>
+                    <a href="https://metinruzgar.com/rehber/restoran-no-show-gelmeyen-masa-nasil-onlenir?utm_source=github_pages&utm_medium=calculator&utm_campaign=acik_kaynak_arac" target="_blank" rel="noopener">→ Restoranlarda No-Show (Gelmeyen Masa) Nasıl Önlenir?</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: SALON -->
+          <div id="panel-salon" data-tab-panel="salon" role="tabpanel" hidden>
+            <div class="calc-grid">
+              <div>
+                <h2 class="panel-heading">Kuaför, Berber &amp; Güzellik Merkezi Gelir Kıyaslayıcı</h2>
+                <p class="panel-desc">Unutulan randevuların boş koltuk maliyetini ve aracı uygulamalara ödenen komisyon yükünü kendi salon verinizle karşılaştırın.</p>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="salon-noshow">Haftalık boş kalan / son dakika iptal randevu</label>
+                    <span class="control-val" id="salon-noshow-val">6 randevu / hafta</span>
+                  </div>
+                  <input type="range" id="salon-noshow" min="1" max="40" step="1" value="6">
+                  <div class="control-hint">Hatırlatma gitmediği için unutulan veya geç iptal edilen koltuklar.</div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="salon-ticket">Ortalama işlem veya seans tutarı</label>
+                    <span class="control-val" id="salon-ticket-val">950 ₺</span>
+                  </div>
+                  <input type="range" id="salon-ticket" min="300" max="8000" step="50" value="950">
+                  <div class="control-hint">Saç/sakal, boya, bakım, lazer epilasyon veya cilt bakımı ortalaması.</div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="salon-monthly">Aylık toplam randevu adedi</label>
+                    <span class="control-val" id="salon-monthly-val">220 randevu / ay</span>
+                  </div>
+                  <input type="range" id="salon-monthly" min="50" max="1500" step="10" value="220">
+                  <div class="control-hint">Salonunuzdaki tüm uzmanların aylık toplam randevu hacmi.</div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="salon-comm">Aracı pazar yeri komisyon oranı</label>
+                    <span class="control-val" id="salon-comm-val">%15</span>
+                  </div>
+                  <input type="range" id="salon-comm" min="0" max="25" step="1" value="15">
+                  <div class="control-hint">Aracı uygulama kullanmıyorsanız %0'a çekerek yalnızca no-show etkisini görebilirsiniz.</div>
+                </div>
+              </div>
+
+              <div class="results-stack">
+                <div class="kpi-grid">
+                  <div class="kpi-box">
+                    <div class="kpi-label">Aylık Boş Koltuk / Seans Kaybı</div>
+                    <div class="kpi-number" id="salon-out-empty">0 ₺</div>
+                    <div class="kpi-note">Gelmeyen müşteriler nedeniyle boş geçen saatler</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-label">Aracı Platforma Giden Aylık Komisyon</div>
+                    <div class="kpi-number" id="salon-out-comm">0 ₺</div>
+                    <div class="kpi-note">Kendi müşterinizden kesilen komisyon maliyeti</div>
+                  </div>
+                </div>
+
+                <div class="kpi-box is-danger">
+                  <div class="kpi-label">Yıllık Toplam Gelir Sızıntısı</div>
+                  <div class="kpi-number" id="salon-out-yearly">0 ₺</div>
+                  <div class="kpi-note">Boş koltuk + aracı komisyonu 12 aylık toplamı</div>
+                </div>
+
+                <div class="kpi-box is-gain">
+                  <div class="kpi-label">Korunabilir Yıllık Salon Kazancı</div>
+                  <div class="kpi-number" id="salon-out-gain">0 ₺</div>
+                  <div class="kpi-note">1 saat önce WhatsApp hatırlatma (%70 no-show düşüşü) + %0 komisyonlu kendi randevu ekranı</div>
+                </div>
+
+                <div class="resource-box">
+                  <p class="resource-title">Gerçek Saha Örneği ve Canlı Salon Simülatörleri</p>
+                  <div class="resource-links">
+                    <a href="https://metinruzgar.com/kuafor-randevu-sistemi?utm_source=github_pages&utm_medium=calculator&utm_campaign=acik_kaynak_arac#hizli-onizleme" target="_blank" rel="noopener">→ Kuaför Randevu Sistemi — Zarif Kuaför Saha Mimarisi ve Canlı Simülatör</a>
+                    <a href="https://metinruzgar.com/guzellik-merkezi-randevu-sistemi?utm_source=github_pages&utm_medium=calculator&utm_campaign=acik_kaynak_arac#canli-onizleme" target="_blank" rel="noopener">→ Güzellik Merkezi Seans, Paket ve Cihaz Eşleştirme Paneli</a>
+                    <a href="https://metinruzgar.com/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi?utm_source=github_pages&utm_medium=calculator&utm_campaign=acik_kaynak_arac" target="_blank" rel="noopener">→ Uygulama İndirmeden Komisyonsuz Kuaför Randevu Rehberi</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: KOBİ ERP -->
+          <div id="panel-erp" data-tab-panel="erp" role="tabpanel" hidden>
+            <div class="calc-grid">
+              <div>
+                <h2 class="panel-heading">Üretim &amp; Çok Şubeli KOBİ Fire ve Maliyet Hesaplayıcı</h2>
+                <p class="panel-desc">Reçeteye bağlanmayan süreç firesi, tedarikçi zamlarının geç yansıtılması ve manuel Excel birleştirme mesaisinin yıllık etkisini görün.</p>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="erp-spend">Aylık hammadde ve ambalaj alımı</label>
+                    <span class="control-val" id="erp-spend-val">850.000 ₺</span>
+                  </div>
+                  <input type="range" id="erp-spend" min="100000" max="5000000" step="50000" value="850000">
+                  <div class="control-hint">Ana hammadde + kutu, etiket ve koruyucu ambalaj dahil aylık alım.</div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="erp-scrap">Kayıt dışı gerçek süreç firesi</label>
+                    <span class="control-val" id="erp-scrap-val">%4</span>
+                  </div>
+                  <input type="range" id="erp-scrap" min="0.5" max="12" step="0.5" value="4">
+                  <div class="control-hint">Kesim, pişirme, tartım veya paketleme sırasında reçeteye işlenmeyen kayıp.</div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="erp-lag">Geç maliyet güncelleme marj kaybı</label>
+                    <span class="control-val" id="erp-lag-val">%3</span>
+                  </div>
+                  <input type="range" id="erp-lag" min="0" max="8" step="0.5" value="3">
+                  <div class="control-hint">Alış faturası arttığında satış fiyatının eski tablodan kalması nedeniyle eriyen marj.</div>
+                </div>
+
+                <div class="control-group">
+                  <div class="control-header">
+                    <label for="erp-hours">Haftalık Excel birleştirme ve çift kayıt mesaisi</label>
+                    <span class="control-val" id="erp-hours-val">8 saat / hafta</span>
+                  </div>
+                  <input type="range" id="erp-hours" min="2" max="40" step="1" value="8">
+                  <div class="control-hint">Depo, ön muhasebe ve şube tablolarını elle eşleştirme süresi.</div>
+                </div>
+              </div>
+
+              <div class="results-stack">
+                <div class="kpi-grid">
+                  <div class="kpi-box">
+                    <div class="kpi-label">Aylık Görünmeyen Fire Maliyeti</div>
+                    <div class="kpi-number" id="erp-out-scrap">0 ₺</div>
+                    <div class="kpi-note">Depo sayımında açık olarak çıkan tutar</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-label">Aylık Geç Fiyat Yansıtma Kaybı</div>
+                    <div class="kpi-number" id="erp-out-lag">0 ₺</div>
+                    <div class="kpi-note">Güncellenmeyen birim maliyet farkı</div>
+                  </div>
+                </div>
+
+                <div class="kpi-box is-danger">
+                  <div class="kpi-label">Yıllık Toplam Görünmeyen Nakit Erimesi</div>
+                  <div class="kpi-number" id="erp-out-yearly">0 ₺</div>
+                  <div class="kpi-note">12 aylık fire + marj erimesi kümülatif faturası</div>
+                </div>
+
+                <div class="kpi-box is-gain">
+                  <div class="kpi-label">Yıllık Kurtarılabilir Ekip Mesaisi</div>
+                  <div class="kpi-number" id="erp-out-hours">0 saat / yıl</div>
+                  <div class="kpi-note">Tek sipariş onayıyla stok, cari ve primin eş zamanlı işlenmesi (%80 zaman kazancı)</div>
+                </div>
+
+                <div class="resource-box">
+                  <p class="resource-title">Formsuz Canlı ERP Paneli ve Geçiş Rehberleri</p>
+                  <div class="resource-links">
+                    <a href="https://metinruzgar.com/erp-panel-yonetimi?utm_source=github_pages&utm_medium=calculator&utm_campaign=acik_kaynak_arac#canli-onizleme" target="_blank" rel="noopener">→ Merkezi ERP Panel Yönetimi — Form Doldurmadan Canlı Simülatörü Dene</a>
+                    <a href="https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi?utm_source=github_pages&utm_medium=calculator&utm_campaign=acik_kaynak_arac" target="_blank" rel="noopener">→ Excel'den Web Tabanlı ERP Sistemine Aşamalı Geçiş Rehberi</a>
+                    <a href="https://metinruzgar.com/rehber/uretimde-recete-ve-fire-maliyeti-nasil-hesaplanir?utm_source=github_pages&utm_medium=calculator&utm_campaign=acik_kaynak_arac" target="_blank" rel="noopener">→ Üretimde Reçete, Hammadde Düşümü ve Fire Maliyeti Hesaplama</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontrol-listesi" class="section">
+      <div class="container">
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h2>12 Maddelik İşletme Otomasyon Hazırlık Kontrol Listesi</h2>
+              <p>İşletmenizde hâlihazırda çalışan süreçleri işaretleyin; eksik kalan noktaları tek tıkla kopyalayıp ekibinizle paylaşın.</p>
+            </div>
+            <div class="score-pill" id="checklist-score" aria-live="polite">0 / 12 Tamamlandı · %0</div>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-bar" id="checklist-progress"></div>
+          </div>
+
+          <div class="checklist-grid">
+            <div class="check-card">
+              <h3>Restoran &amp; Kafe (4 Madde)</h3>
+              <ul class="check-list">
+                <li class="check-item"><label><input type="checkbox" data-check-id="r1"><span>Mevcut 0212/0850 sabit hat yoğun saatlerde bile meşgule düşmeden ilk çalışta açılıyor.</span></label></li>
+                <li class="check-item"><label><input type="checkbox" data-check-id="r2"><span>Masa saatinden 3 saat önce misafire tek dokunuşluk WhatsApp teyit mesajı gidiyor.</span></label></li>
+                <li class="check-item"><label><input type="checkbox" data-check-id="r3"><span>Yabancı dilde arayan misafirler kendi dilinde karşılanıp Türkçe özet panele düşüyor.</span></label></li>
+                <li class="check-item"><label><input type="checkbox" data-check-id="r4"><span>Müdavim ve rezervasyon verisi aracı platform yerine %0 komisyonla kendi panelimizde kalıyor.</span></label></li>
+              </ul>
+            </div>
+
+            <div class="check-card">
+              <h3>Kuaför &amp; Güzellik Salonu (4 Madde)</h3>
+              <ul class="check-list">
+                <li class="check-item"><label><input type="checkbox" data-check-id="s1"><span>Müşteri uygulama indirmeden ve şifre oluşturmadan 20 saniyede kendi randevusunu seçebiliyor.</span></label></li>
+                <li class="check-item"><label><input type="checkbox" data-check-id="s2"><span>WhatsApp otomasyonu grup sohbetlerine ve şahsi mesajlara karışmadan yalnızca randevu taleplerini karşılıyor.</span></label></li>
+                <li class="check-item"><label><input type="checkbox" data-check-id="s3"><span>Randevuya 1 saat kala otomatik WhatsApp hatırlatması gidip iptal olan koltuk anında yeniden açılıyor.</span></label></li>
+                <li class="check-item"><label><input type="checkbox" data-check-id="s4"><span>Günlük ciro, personel hakedişi ve salon net kazancı akşam hesap makinesi olmadan otomatik çıkıyor.</span></label></li>
+              </ul>
+            </div>
+
+            <div class="check-card">
+              <h3>Üretim &amp; Çok Şubeli KOBİ (4 Madde)</h3>
+              <ul class="check-list">
+                <li class="check-item"><label><input type="checkbox" data-check-id="e1"><span>Tek bir sipariş onayı stok düşümünü, cari bakiyeyi ve satış ekibi primini eş zamanlı güncelliyor.</span></label></li>
+                <li class="check-item"><label><input type="checkbox" data-check-id="e2"><span>Yardımcı ambalaj kalemleri ve gerçek süreç firesi güncel ürün reçetelerine bağlı çalışıyor.</span></label></li>
+                <li class="check-item"><label><input type="checkbox" data-check-id="e3"><span>Merkez üretim deposu ile şube stok transferleri ve nakit akışı cep telefonundan canlı izleniyor.</span></label></li>
+                <li class="check-item"><label><input type="checkbox" data-check-id="e4"><span>Depo, üretim, ön muhasebe ve satış birimleri yalnızca kendi rolüne ait yetkili ekranları görüyor.</span></label></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="toolbar-actions">
+            <button type="button" class="btn" id="copy-summary-btn">Hesap ve Kontrol Özeti Kopyala</button>
+            <button type="button" class="btn btn-secondary" id="reset-checklist-btn">Seçimleri Sıfırla</button>
+            <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="metodoloji" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Hesaplama Metodolojisi ve Sıkça Sorulanlar</h2>
+            <p>Tüm formüller açık kaynak kodludur; doğrudan tarayıcınızda çalışır ve hiçbir verinizi dışarıya göndermez.</p>
+          </div>
+        </div>
+
+        <div class="faq-grid">
+          <article class="faq-item">
+            <h3>Restoran kayıp cirosu nasıl hesaplanır?</h3>
+            <p>Haftalık cevapsız çağrı adedi seçtiğiniz dönüşüm oranıyla çarpılarak kaçırılan masa bulunur. Haftalık gelmeyen masa sayısıyla toplanıp ortalama masa adisyonu üzerinden 4,33 hafta (aylık) ve 52 hafta (yıllık) toplam kayıp çıkarılır.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Salon geri kazanım oranı neden %70 alınır?</h3>
+            <p>1 saat önce iletilen WhatsApp hatırlatmaları unutulan randevuların büyük kısmını önler; iptal edenlerin koltuğu ise anında takvimde yeniden açılır. Kendi randevu ekranınızla aracı komisyonu tamamen sıfırlandığı için iki kazanç birlikte gösterilir.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Girdiğim rakamlar bir yere kaydediliyor mu?</h3>
+            <p>Hayır. Bu sayfa tamamen statik, açık kaynak (MIT) bir web aracıdır. Hesaplamalar kendi cihazınızda anlık yapılır; kontrol listesi işaretleriniz yalnızca kendi tarayıcınızda saklanır.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Metin Rüzgar</strong> · Açık Kaynak İşletme Otomasyonu Araçları (MIT Lisansı)
+      </div>
+      <div class="footer-links">
+        <a href="https://metinruzgar.com/?utm_source=github_pages&utm_medium=footer&utm_campaign=acik_kaynak_arac" target="_blank" rel="noopener">metinruzgar.com</a>
+        <a href="https://metinruzgar.com/rehber?utm_source=github_pages&utm_medium=footer&utm_campaign=acik_kaynak_arac" target="_blank" rel="noopener">Rehber</a>
+        <a href="https://github.com/metinalici41/metinalici41.github.io" target="_blank" rel="noopener">GitHub Kaynak Kodu</a>
+        <a href="https://www.linkedin.com/in/metinruzgarai" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://medium.com/@metinruzgarai" target="_blank" rel="noopener">Medium</a>
+        <a href="https://youtube.com/@metinruzgarai" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/metinruzgar.ai/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

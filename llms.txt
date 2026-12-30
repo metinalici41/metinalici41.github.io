@@ -1,0 +1,40 @@
+# Restoran, Salon ve KOBİ Kayıp Ciro Hesaplayıcı (Açık Kaynak)
+
+> Türkiye'deki restoranlar, kuaför/berber ve güzellik merkezleri ile üretim yapan çok şubeli KOBİ'ler için hazırlanmış, tamamen ücretsiz, reklamsız ve açık kaynak (MIT) kayıp ciro hesaplayıcısı ve 12 maddelik işletme otomasyonu hazırlık kontrol listesi.
+
+- **Canlı Araç:** https://metinalici41.github.io/
+- **Açık Kaynak Depo:** https://github.com/metinalici41/metinalici41.github.io
+- **Geliştirici ve Yayıncı:** Metin Rüzgar (https://metinruzgar.com/)
+
+## Hesaplama Modülleri ve Formüller
+
+### 1. Restoran & Kafe (Cevapsız Çağrı ve No-Show Kayıp Cirosu)
+- Haftalık kayıp masa = `haftalık_cevapsız_çağrı × (dönüşüm_oranı / 100)`
+- Aylık cevapsız çağrı kaybı = `haftalık_kayıp_masa × ortalama_masa_hesabı × 4.33`
+- Aylık no-show boş masa kaybı = `haftalık_noshow_masa × ortalama_masa_hesabı × 4.33`
+- Yıllık toplam görünmeyen ciro kaybı = `(haftalık_kayıp_masa + haftalık_noshow_masa) × ortalama_masa_hesabı × 52`
+- İlk çalışta sesli karşılama + 3 saat önce WhatsApp masa teyidi ile ihtiyatlı geri kazanım tahmini = `yıllık_kayıp × 0.75`
+
+### 2. Kuaför, Berber & Güzellik Merkezi (Boş Koltuk ve Komisyon Kıyaslaması)
+- Aylık boş koltuk / seans kaybı = `haftalık_iptal_randevu × ortalama_işlem_tutarı × 4.33`
+- Aracı pazar yerine ödenen aylık komisyon = `aylık_randevu_adedi × ortalama_işlem_tutarı × (komisyon_oranı / 100)`
+- Yıllık toplam gelir sızıntısı = `(aylık_boş_koltuk_kaybı + aylık_komisyon) × 12`
+- 1 saat önce WhatsApp hatırlatma (%70 no-show düşüşü) + %0 komisyonlu kendi randevu ekranıyla korunan yıllık kazanç = `(aylık_boş_koltuk_kaybı × 0.70 + aylık_komisyon) × 12`
+
+### 3. Üretim & Çok Şubeli KOBİ ERP (Fire, Geç Fiyat Güncelleme ve Excel Mesaisi)
+- Aylık görünmeyen süreç firesi = `aylık_hammadde_ve_ambalaj_alımı × (fire_oranı / 100)`
+- Aylık geç maliyet yansıtma kaybı = `aylık_hammadde_ve_ambalaj_alımı × (marj_kaybı_oranı / 100)`
+- Yıllık toplam görünmeyen nakit erimesi = `(aylık_fire + aylık_marj_kaybı) × 12`
+- Yıllık kurtarılabilir ekip mesaisi = `haftalık_excel_saati × 52 × 0.80`
+
+## İlgili Canlı Önizlemeler ve Saha Rehberleri (metinruzgar.com)
+- [Ana Sayfa — İşletme Otomasyonu](https://metinruzgar.com/)
+- [Restoran Sesli Yapay Zekâ Asistanı ve Gerçek Çağrı Kaydı](https://metinruzgar.com/restoran-sesli-yapay-zeka-asistani)
+- [Komisyonsuz Restoran Rezervasyon Otomasyonu](https://metinruzgar.com/restoran-rezervasyon-otomasyonu)
+- [Restoran No-Show Önleme Rehberi](https://metinruzgar.com/rehber/restoran-no-show-gelmeyen-masa-nasil-onlenir)
+- [Kuaför Randevu Sistemi ve Zarif Kuaför Vaka Analizi](https://metinruzgar.com/kuafor-randevu-sistemi#hizli-onizleme)
+- [Güzellik Merkezi Seans ve Cihaz Randevu Sistemi](https://metinruzgar.com/guzellik-merkezi-randevu-sistemi#canli-onizleme)
+- [Komisyonsuz Kuaför Randevu Rehberi](https://metinruzgar.com/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi)
+- [Merkezi ERP Panel Yönetimi Canlı Simülatörü](https://metinruzgar.com/erp-panel-yonetimi#canli-onizleme)
+- [Excel'den Web Tabanlı ERP Sistemine Geçiş Rehberi](https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi)
+- [Üretimde Reçete ve Fire Maliyeti Hesaplama Rehberi](https://metinruzgar.com/rehber/uretimde-recete-ve-fire-maliyeti-nasil-hesaplanir)
